@@ -1,5 +1,7 @@
 ## The Source Code and Benchmark Dataset for QuickhullDisk, a Quickhull-like Algorithm for Constructing the Convex Hull of 2D Disks
 
+**Contributors: Chanyoung Song, Joonghyun Ryu, and Deok-Soo Kim.**
+
 This is for constructing the convex hull of disks in the plane. 
 It contains 
  1) a robust implementation of QuickhullDisk algorithm in C++, 
