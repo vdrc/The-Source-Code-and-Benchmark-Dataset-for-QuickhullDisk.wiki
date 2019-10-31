@@ -5,6 +5,8 @@ It contains
  1) a robust implementation of QuickhullDisk algorithm in C++, 
  2) input data to test QuickhullDisk algorithm.  
 
+This is open data under the CC BY license http://creativecommons.org/licenses/by/4.0/. 
+
 For a reference, this data is same as the one in Mendeley Data ( http://dx.doi.org/10.17632/h7c6rhb4vr.1 (not active yet)).
 
 You can find more details in the following reference.
